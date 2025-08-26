@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>World War 3 Scenario Analysis Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="dashboard">
+        <!-- Header Section -->
+        <header class="dashboard-header">
+            <div class="container">
+                <div class="header-content">
+                    <div class="title-section">
+                        <h1>World War 3 Scenario Analysis Dashboard</h1>
+                        <p class="subtitle">Intelligence Briefing & Risk Assessment</p>
+                    </div>
+                    <div class="risk-indicator">
+                        <div class="risk-meter">
+                            <div class="risk-value">40.5%</div>
+                            <div class="risk-label">Global Tension Level</div>
+                        </div>
+                        <div class="update-info">
+                            <div class="date">Updated: Aug 26, 2025</div>
+                            <div class="consensus">357 Experts Surveyed</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </header>
+
+        <!-- Navigation Tabs -->
+        <nav class="dashboard-nav">
+            <div class="container">
+                <div class="nav-tabs">
+                    <button class="tab-btn active" data-tab="overview">Overview & Risk Assessment</button>
+                    <button class="tab-btn" data-tab="scenarios">Scenario Analysis</button>
+                    <button class="tab-btn" data-tab="alignments">Country Alignments</button>
+                    <button class="tab-btn" data-tab="hotspots">Conflict Hotspots</button>
+                    <button class="tab-btn" data-tab="timeline">Timeline & Predictions</button>
+                </div>
+            </div>
+        </nav>
+
+        <!-- Main Content -->
+        <main class="dashboard-main">
+            <div class="container">
+                
+                <!-- Tab 1: Overview & Risk Assessment -->
+                <div id="overview" class="tab-content active">
+                    <div class="overview-grid">
+                        <div class="risk-gauge-section">
+                            <div class="card">
+                                <div class="card__header">
+                                    <h2>WW3 Probability Assessment</h2>
+                                </div>
+                                <div class="card__body">
+                                    <div class="probability-gauge">
+                                        <div class="gauge-circle">
+                                            <div class="gauge-fill" style="--percentage: 40.5;"></div>
+                                            <div class="gauge-center">
+                                                <span class="gauge-value">40.5%</span>
+                                                <span class="gauge-subtitle">Risk Level</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="stats-cards">
+                            <div class="stat-card">
+                                <div class="stat-value">357</div>
+                                <div class="stat-label">Experts Surveyed</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value">62%</div>
+                                <div class="stat-label">Expect Worse World by 2035</div>
+                            </div>
+                            <div class="stat-card">
+                                <div class="stat-value">9</div>
+                                <div class="stat-label">Nuclear Powers</div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                    <div class="risk-factors-section">
+                        <div class="card">
+                            <div class="card__header">
+                                <h3>Key Risk Factors</h3>
+                            </div>
+                            <div class="card__body">
+                                <div class="risk-factors-list" id="riskFactorsList">
+                                    <!-- Risk factors will be populated by JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 2: Scenario Analysis -->
+                <div id="scenarios" class="tab-content">
+                    <div class="scenarios-header">
+                        <h2>WW3 Scenario Analysis</h2>
+                        <p>Expert-assessed conflict scenarios and probability estimates</p>
+                    </div>
+                    <div class="scenarios-grid" id="scenariosGrid">
+                        <!-- Scenarios will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Tab 3: Country Alignments -->
+                <div id="alignments" class="tab-content">
+                    <div class="alignments-header">
+                        <h2>Global Alliance Structures</h2>
+                        <p>Potential country alignments in a global conflict scenario</p>
+                    </div>
+                    
+                    <div class="alliance-filters">
+                        <button class="filter-btn active" data-filter="all">All Countries</button>
+                        <button class="filter-btn" data-filter="western">Western Alliance</button>
+                        <button class="filter-btn" data-filter="eastern">Eastern Alliance</button>
+                        <button class="filter-btn" data-filter="neutral">Neutral/Uncertain</button>
+                    </div>
+                    
+                    <div class="alliances-container">
+                        <div class="alliance-block western-alliance">
+                            <div class="alliance-header">
+                                <h3>🔵 Western Alliance (NATO+)</h3>
+                                <span class="country-count" id="westernCount">15 countries</span>
+                            </div>
+                            <div class="countries-grid" id="westernCountries">
+                                <!-- Western countries will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        
+                        <div class="alliance-block eastern-alliance">
+                            <div class="alliance-header">
+                                <h3>🔴 Eastern Alliance (Russia-China Axis)</h3>
+                                <span class="country-count" id="easternCount">9 countries</span>
+                            </div>
+                            <div class="countries-grid" id="easternCountries">
+                                <!-- Eastern countries will be populated by JavaScript -->
+                            </div>
+                        </div>
+                        
+                        <div class="alliance-block neutral-alliance">
+                            <div class="alliance-header">
+                                <h3>⚪ Neutral/Uncertain</h3>
+                                <span class="country-count" id="neutralCount">9 countries</span>
+                            </div>
+                            <div class="countries-grid" id="neutralCountries">
+                                <!-- Neutral countries will be populated by JavaScript -->
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Tab 4: Conflict Hotspots -->
+                <div id="hotspots" class="tab-content">
+                    <div class="hotspots-header">
+                        <h2>Global Conflict Hotspots</h2>
+                        <p>Current tension areas with escalation potential</p>
+                    </div>
+                    <div class="hotspots-grid" id="hotspotsGrid">
+                        <!-- Hotspots will be populated by JavaScript -->
+                    </div>
+                </div>
+
+                <!-- Tab 5: Timeline & Predictions -->
+                <div id="timeline" class="tab-content">
+                    <div class="timeline-header">
+                        <h2>Expert Predictions & Timeline</h2>
+                        <p>Forecasts and warning indicators from intelligence sources</p>
+                    </div>
+                    
+                    <div class="predictions-section">
+                        <div class="card">
+                            <div class="card__header">
+                                <h3>Expert Consensus</h3>
+                            </div>
+                            <div class="card__body">
+                                <div class="predictions-list" id="predictionsList">
+                                    <!-- Predictions will be populated by JavaScript -->
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="card">
+                            <div class="card__header">
+                                <h3>Key Warning Indicators</h3>
+                            </div>
+                            <div class="card__body">
+                                <div class="warning-indicators">
+                                    <div class="indicator-item">
+                                        <span class="indicator-status critical">🔴</span>
+                                        <span class="indicator-text">Military mobilization patterns</span>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <span class="indicator-status high">🟠</span>
+                                        <span class="indicator-text">Diplomatic communication breakdown</span>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <span class="indicator-status medium">🟡</span>
+                                        <span class="indicator-text">Economic warfare escalation</span>
+                                    </div>
+                                    <div class="indicator-item">
+                                        <span class="indicator-status low">🟢</span>
+                                        <span class="indicator-text">Nuclear facility security</span>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </main>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
